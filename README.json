@@ -686,11 +686,11 @@
             "id": 30203935,
             "language": "Clojure",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T02:04:52Z",
-            "open_issues": 4976,
+            "last_commit": "2026-11-29T01:01:01Z",
+            "open_issues": 4941,
             "owner": "metabase",
             "repo": "metabase",
-            "stars": 50632,
+            "stars": 50655,
             "topics": [
               "analytics",
               "bi",
@@ -730,7 +730,7 @@
             "open_issues": 139,
             "owner": "allegro",
             "repo": "turnilo",
-            "stars": 768,
+            "stars": 767,
             "topics": [
               "business-intelligence",
               "data-visualization",
@@ -1203,7 +1203,7 @@
             "open_issues": 78,
             "owner": "spiculedata",
             "repo": "saiku",
-            "stars": 1339,
+            "stars": 1338,
             "topics": [
               "analytics",
               "apache-calcite",
@@ -1223,7 +1223,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T02:36:19.393Z",
+    "last_updated": "2026-11-29T01:12:25.187Z",
     "original_repository_info": {
       "archived": false,
       "description": null,
