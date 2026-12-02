@@ -48,7 +48,7 @@
 
 ## UI
 
-* [metabase](https://github.com/metabase/metabase) ⭐ 50,719 | 🐛 4,915 | 🌐 Clojure | 📅 2026-12-01
+* [metabase](https://github.com/metabase/metabase) ⭐ 50,768 | 🐛 4,774 | 🌐 Clojure | 📅 2026-12-02
 * [turnilo](https://github.com/allegro/turnilo) ⚠️ Archived
 * [swiv](https://github.com/yahoo/swiv) ⚠️ Archived
 * [graphana-druid-plugin](https://github.com/grafana-druid-plugin/druidplugin) ⭐ 103 | 🐛 49 | 🌐 TypeScript | 📅 2023-02-28
@@ -158,7 +158,7 @@
 
 ## OpenSource OLAP
 
-* [Saiku](https://github.com/OSBI/saiku) ⭐ 1,338 | 🐛 74 | 🌐 Java | 📅 2026-11-30
+* [Saiku](https://github.com/OSBI/saiku) ⭐ 1,338 | 🐛 77 | 🌐 Java | 📅 2026-12-01
 * [olap4j](http://olap4j.org/)
 * [Mondrian](https://community.hitachivantara.com/docs/DOC-1009853)
 * [Pentaho](https://www.hitachivantara.com/go/pentaho.html?source=pentaho-redirect)
@@ -166,4 +166,4 @@
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._

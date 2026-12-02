@@ -686,11 +686,11 @@
             "id": 30203935,
             "language": "Clojure",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-01T09:19:36Z",
-            "open_issues": 4915,
+            "last_commit": "2026-12-02T15:59:55Z",
+            "open_issues": 4774,
             "owner": "metabase",
             "repo": "metabase",
-            "stars": 50719,
+            "stars": 50768,
             "topics": [
               "analytics",
               "bi",
@@ -1199,8 +1199,8 @@
             "id": 2521861,
             "language": "Java",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T19:29:45Z",
-            "open_issues": 74,
+            "last_commit": "2026-12-01T19:41:42Z",
+            "open_issues": 77,
             "owner": "spiculedata",
             "repo": "saiku",
             "stars": 1338,
@@ -1223,7 +1223,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T09:20:51.165Z",
+    "last_updated": "2026-12-02T16:02:22.014Z",
     "original_repository_info": {
       "archived": false,
       "description": null,
